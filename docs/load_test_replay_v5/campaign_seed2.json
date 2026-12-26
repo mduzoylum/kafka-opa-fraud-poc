@@ -1,0 +1,404 @@
+{
+ "config": {
+  "mode": "campaign",
+  "duration_s": 60,
+  "target_tps": 100,
+  "threads": 20,
+  "seed": 2,
+  "source": "real_transactions.json (Log Replay, örnekleme)",
+  "user_pool": 20000
+ },
+ "load_generator": {
+  "sent": 14000,
+  "success": 14000,
+  "failed": 0,
+  "wall_s": 60.292,
+  "actual_tps": 232.2,
+  "success_rate_percent": 100.0,
+  "ack_latency_ms": {
+   "average": 18.07,
+   "p50": 17.8,
+   "p95": 23.61,
+   "p99": 26.04,
+   "max": 52.27
+  }
+ },
+ "fraud_service": {
+  "processed_total": 14000.0,
+  "processed_within_send_window": 14000.0,
+  "throughput_tps_window": 232.2,
+  "steady_throughput_tps_median": 106.0,
+  "drain_seconds_after_send": 0.01,
+  "opa_call_ms_mean": 4.09,
+  "opa_call_ms_p95_est": 9.25,
+  "opa_call_count": 14000.0,
+  "denied_share_percent": 22.8
+ },
+ "kafka_backlog": {
+  "max_unprocessed": 390.0,
+  "max_committed_lag": 2500,
+  "final_committed_lag": 300
+ },
+ "series": [
+  {
+   "t": 0.02,
+   "processed": 0.0,
+   "sent": 0,
+   "committed_lag": 0
+  },
+  {
+   "t": 1.03,
+   "processed": 100.0,
+   "sent": 200,
+   "committed_lag": 200
+  },
+  {
+   "t": 2.05,
+   "processed": 200.0,
+   "sent": 300,
+   "committed_lag": 100
+  },
+  {
+   "t": 3.07,
+   "processed": 316.0,
+   "sent": 400,
+   "committed_lag": 200
+  },
+  {
+   "t": 4.08,
+   "processed": 423.0,
+   "sent": 500,
+   "committed_lag": 300
+  },
+  {
+   "t": 5.09,
+   "processed": 540.0,
+   "sent": 600,
+   "committed_lag": 400
+  },
+  {
+   "t": 6.1,
+   "processed": 647.0,
+   "sent": 700,
+   "committed_lag": 500
+  },
+  {
+   "t": 7.12,
+   "processed": 748.0,
+   "sent": 800,
+   "committed_lag": 100
+  },
+  {
+   "t": 8.14,
+   "processed": 859.0,
+   "sent": 900,
+   "committed_lag": 200
+  },
+  {
+   "t": 9.15,
+   "processed": 1000.0,
+   "sent": 1000,
+   "committed_lag": 300
+  },
+  {
+   "t": 10.16,
+   "processed": 1091.0,
+   "sent": 1100,
+   "committed_lag": 400
+  },
+  {
+   "t": 11.17,
+   "processed": 1200.0,
+   "sent": 1200,
+   "committed_lag": 500
+  },
+  {
+   "t": 12.18,
+   "processed": 1294.0,
+   "sent": 1300,
+   "committed_lag": 100
+  },
+  {
+   "t": 13.18,
+   "processed": 1400.0,
+   "sent": 1400,
+   "committed_lag": 200
+  },
+  {
+   "t": 14.19,
+   "processed": 1500.0,
+   "sent": 1500,
+   "committed_lag": 300
+  },
+  {
+   "t": 15.2,
+   "processed": 1573.0,
+   "sent": 1600,
+   "committed_lag": 400
+  },
+  {
+   "t": 16.22,
+   "processed": 1700.0,
+   "sent": 1700,
+   "committed_lag": 500
+  },
+  {
+   "t": 17.22,
+   "processed": 1800.0,
+   "sent": 1800,
+   "committed_lag": 100
+  },
+  {
+   "t": 18.23,
+   "processed": 1900.0,
+   "sent": 1900,
+   "committed_lag": 200
+  },
+  {
+   "t": 19.24,
+   "processed": 2000.0,
+   "sent": 2000,
+   "committed_lag": 300
+  },
+  {
+   "t": 20.25,
+   "processed": 2123.0,
+   "sent": 2500,
+   "committed_lag": 800
+  },
+  {
+   "t": 21.25,
+   "processed": 2610.0,
+   "sent": 3000,
+   "committed_lag": 1300
+  },
+  {
+   "t": 22.26,
+   "processed": 3147.0,
+   "sent": 3500,
+   "committed_lag": 500
+  },
+  {
+   "t": 23.27,
+   "processed": 3653.0,
+   "sent": 4000,
+   "committed_lag": 1000
+  },
+  {
+   "t": 24.28,
+   "processed": 4177.0,
+   "sent": 4500,
+   "committed_lag": 1500
+  },
+  {
+   "t": 25.28,
+   "processed": 4660.0,
+   "sent": 5000,
+   "committed_lag": 2000
+  },
+  {
+   "t": 26.29,
+   "processed": 5164.0,
+   "sent": 5500,
+   "committed_lag": 2500
+  },
+  {
+   "t": 27.3,
+   "processed": 5655.0,
+   "sent": 6000,
+   "committed_lag": 500
+  },
+  {
+   "t": 28.31,
+   "processed": 6179.0,
+   "sent": 6500,
+   "committed_lag": 1000
+  },
+  {
+   "t": 29.32,
+   "processed": 6660.0,
+   "sent": 7000,
+   "committed_lag": 1500
+  },
+  {
+   "t": 30.32,
+   "processed": 7193.0,
+   "sent": 7500,
+   "committed_lag": 2000
+  },
+  {
+   "t": 31.34,
+   "processed": 7666.0,
+   "sent": 8000,
+   "committed_lag": 2500
+  },
+  {
+   "t": 32.34,
+   "processed": 8213.0,
+   "sent": 8500,
+   "committed_lag": 500
+  },
+  {
+   "t": 33.35,
+   "processed": 8676.0,
+   "sent": 9000,
+   "committed_lag": 1000
+  },
+  {
+   "t": 34.36,
+   "processed": 9230.0,
+   "sent": 9500,
+   "committed_lag": 1500
+  },
+  {
+   "t": 35.37,
+   "processed": 9686.0,
+   "sent": 10000,
+   "committed_lag": 2000
+  },
+  {
+   "t": 36.37,
+   "processed": 10207.0,
+   "sent": 10500,
+   "committed_lag": 2500
+  },
+  {
+   "t": 37.38,
+   "processed": 10728.0,
+   "sent": 11000,
+   "committed_lag": 500
+  },
+  {
+   "t": 38.39,
+   "processed": 11193.0,
+   "sent": 11500,
+   "committed_lag": 1000
+  },
+  {
+   "t": 39.39,
+   "processed": 11727.0,
+   "sent": 12000,
+   "committed_lag": 1500
+  },
+  {
+   "t": 40.41,
+   "processed": 12100.0,
+   "sent": 12100,
+   "committed_lag": 1600
+  },
+  {
+   "t": 41.42,
+   "processed": 12200.0,
+   "sent": 12200,
+   "committed_lag": 1700
+  },
+  {
+   "t": 42.43,
+   "processed": 12300.0,
+   "sent": 12300,
+   "committed_lag": 100
+  },
+  {
+   "t": 43.45,
+   "processed": 12400.0,
+   "sent": 12400,
+   "committed_lag": 200
+  },
+  {
+   "t": 44.46,
+   "processed": 12500.0,
+   "sent": 12500,
+   "committed_lag": 300
+  },
+  {
+   "t": 45.48,
+   "processed": 12600.0,
+   "sent": 12600,
+   "committed_lag": 400
+  },
+  {
+   "t": 46.5,
+   "processed": 12700.0,
+   "sent": 12700,
+   "committed_lag": 500
+  },
+  {
+   "t": 47.52,
+   "processed": 12800.0,
+   "sent": 12800,
+   "committed_lag": 100
+  },
+  {
+   "t": 48.54,
+   "processed": 12900.0,
+   "sent": 12900,
+   "committed_lag": 200
+  },
+  {
+   "t": 49.56,
+   "processed": 13000.0,
+   "sent": 13000,
+   "committed_lag": 300
+  },
+  {
+   "t": 50.58,
+   "processed": 13100.0,
+   "sent": 13100,
+   "committed_lag": 400
+  },
+  {
+   "t": 51.61,
+   "processed": 13200.0,
+   "sent": 13200,
+   "committed_lag": 500
+  },
+  {
+   "t": 52.62,
+   "processed": 13300.0,
+   "sent": 13300,
+   "committed_lag": 100
+  },
+  {
+   "t": 53.64,
+   "processed": 13400.0,
+   "sent": 13400,
+   "committed_lag": 200
+  },
+  {
+   "t": 54.67,
+   "processed": 13500.0,
+   "sent": 13500,
+   "committed_lag": 300
+  },
+  {
+   "t": 55.68,
+   "processed": 13600.0,
+   "sent": 13600,
+   "committed_lag": 400
+  },
+  {
+   "t": 56.7,
+   "processed": 13700.0,
+   "sent": 13700,
+   "committed_lag": 500
+  },
+  {
+   "t": 57.73,
+   "processed": 13800.0,
+   "sent": 13800,
+   "committed_lag": 100
+  },
+  {
+   "t": 58.75,
+   "processed": 13900.0,
+   "sent": 13900,
+   "committed_lag": 200
+  },
+  {
+   "t": 59.77,
+   "processed": 14000.0,
+   "sent": 14000,
+   "committed_lag": 300
+  }
+ ]
+}

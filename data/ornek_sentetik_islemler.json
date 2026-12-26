@@ -1,0 +1,11 @@
+[
+  {"transaction_id": "txn_synthetic_001", "user_id": 9001, "amount": 245.5, "currency": "TL", "is_3d_secure": true, "is_approved": true, "err_msg": null, "is_tc40_cb": false, "bank": "ornekbank1", "basket_item_count": 2},
+  {"transaction_id": "txn_synthetic_002", "user_id": 9002, "amount": 12999.0, "currency": "USD", "is_3d_secure": false, "is_approved": true, "err_msg": null, "is_tc40_cb": true, "bank": "ornekbank2", "basket_item_count": 1},
+  {"transaction_id": "txn_synthetic_003", "user_id": 9001, "amount": 87.3, "currency": "TL", "is_3d_secure": true, "is_approved": false, "err_msg": "insufficient_funds", "is_tc40_cb": false, "bank": "ornekbank1", "basket_item_count": 4},
+  {"transaction_id": "txn_synthetic_004", "user_id": 9003, "amount": 530.0, "currency": "GBP", "is_3d_secure": false, "is_approved": true, "err_msg": null, "is_tc40_cb": true, "bank": "ornekbank3", "basket_item_count": 1},
+  {"transaction_id": "txn_synthetic_005", "user_id": 9004, "amount": 15.75, "currency": "TL", "is_3d_secure": true, "is_approved": true, "err_msg": null, "is_tc40_cb": false, "bank": "ornekbank2", "basket_item_count": 1},
+  {"transaction_id": "txn_synthetic_006", "user_id": 9005, "amount": 3200.0, "currency": "EUR", "is_3d_secure": false, "is_approved": true, "err_msg": null, "is_tc40_cb": false, "bank": "ornekbank1", "basket_item_count": 3},
+  {"transaction_id": "txn_synthetic_007", "user_id": 9002, "amount": 999.99, "currency": "USD", "is_3d_secure": true, "is_approved": false, "err_msg": "card_declined", "is_tc40_cb": false, "bank": "ornekbank3", "basket_item_count": 2},
+  {"transaction_id": "txn_synthetic_008", "user_id": 9006, "amount": 62.4, "currency": "TL", "is_3d_secure": true, "is_approved": true, "err_msg": null, "is_tc40_cb": false, "bank": "ornekbank2", "basket_item_count": 1},
+  {"transaction_id": "txn_synthetic_009", "user_id": 9007, "amount": 2750.5, "currency": "GBP", "is_3d_secure": false, "is_approved": true, "err_msg": null, "is_tc40_cb": false, "bank": "ornekbank1", "basket_item_count": 3}
+]

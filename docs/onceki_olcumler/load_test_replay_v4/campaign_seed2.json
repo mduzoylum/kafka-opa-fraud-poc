@@ -1,0 +1,620 @@
+{
+ "config": {
+  "mode": "campaign",
+  "duration_s": 60,
+  "target_tps": 100,
+  "threads": 20,
+  "seed": 2,
+  "source": "real_transactions.json (Log Replay, örnekleme)",
+  "user_pool": 20000
+ },
+ "load_generator": {
+  "sent": 14000,
+  "success": 14000,
+  "failed": 0,
+  "wall_s": 60.133,
+  "actual_tps": 232.82,
+  "success_rate_percent": 100.0,
+  "ack_latency_ms": {
+   "average": 15.6,
+   "p50": 14.84,
+   "p95": 22.5,
+   "p99": 36.22,
+   "max": 46.65
+  }
+ },
+ "fraud_service": {
+  "processed_total": 14000.0,
+  "processed_within_send_window": 10162.0,
+  "throughput_tps_window": 168.99,
+  "steady_throughput_tps_median": 120.0,
+  "drain_seconds_after_send": 36.79,
+  "opa_call_ms_mean": 2.62,
+  "opa_call_ms_p95_est": 5.61,
+  "opa_call_count": 14000.0,
+  "denied_share_percent": 48.69
+ },
+ "kafka_backlog": {
+  "max_unprocessed": 4890.0,
+  "max_committed_lag": 2300,
+  "final_committed_lag": -200
+ },
+ "series": [
+  {
+   "t": 0.02,
+   "processed": 0.0,
+   "sent": 0,
+   "committed_lag": 0
+  },
+  {
+   "t": 1.05,
+   "processed": 103.0,
+   "sent": 200,
+   "committed_lag": -150
+  },
+  {
+   "t": 2.07,
+   "processed": 230.0,
+   "sent": 300,
+   "committed_lag": -50
+  },
+  {
+   "t": 3.08,
+   "processed": 322.0,
+   "sent": 400,
+   "committed_lag": 50
+  },
+  {
+   "t": 4.09,
+   "processed": 451.0,
+   "sent": 500,
+   "committed_lag": 150
+  },
+  {
+   "t": 5.11,
+   "processed": 531.0,
+   "sent": 600,
+   "committed_lag": 250
+  },
+  {
+   "t": 6.12,
+   "processed": 668.0,
+   "sent": 700,
+   "committed_lag": -200
+  },
+  {
+   "t": 7.13,
+   "processed": 769.0,
+   "sent": 800,
+   "committed_lag": -100
+  },
+  {
+   "t": 8.14,
+   "processed": 893.0,
+   "sent": 900,
+   "committed_lag": 0
+  },
+  {
+   "t": 9.15,
+   "processed": 997.0,
+   "sent": 1000,
+   "committed_lag": 100
+  },
+  {
+   "t": 10.16,
+   "processed": 1048.0,
+   "sent": 1100,
+   "committed_lag": 200
+  },
+  {
+   "t": 11.17,
+   "processed": 1186.0,
+   "sent": 1200,
+   "committed_lag": -100
+  },
+  {
+   "t": 12.17,
+   "processed": 1262.0,
+   "sent": 1300,
+   "committed_lag": 0
+  },
+  {
+   "t": 13.19,
+   "processed": 1378.0,
+   "sent": 1400,
+   "committed_lag": 100
+  },
+  {
+   "t": 14.21,
+   "processed": 1482.0,
+   "sent": 1500,
+   "committed_lag": 200
+  },
+  {
+   "t": 15.21,
+   "processed": 1572.0,
+   "sent": 1600,
+   "committed_lag": 300
+  },
+  {
+   "t": 16.23,
+   "processed": 1661.0,
+   "sent": 1700,
+   "committed_lag": -100
+  },
+  {
+   "t": 17.23,
+   "processed": 1800.0,
+   "sent": 1800,
+   "committed_lag": 0
+  },
+  {
+   "t": 18.24,
+   "processed": 1872.0,
+   "sent": 1900,
+   "committed_lag": 100
+  },
+  {
+   "t": 19.25,
+   "processed": 1987.0,
+   "sent": 2000,
+   "committed_lag": 200
+  },
+  {
+   "t": 20.25,
+   "processed": 2080.0,
+   "sent": 2500,
+   "committed_lag": 700
+  },
+  {
+   "t": 21.26,
+   "processed": 2564.0,
+   "sent": 3000,
+   "committed_lag": 300
+  },
+  {
+   "t": 22.27,
+   "processed": 2966.0,
+   "sent": 3500,
+   "committed_lag": 800
+  },
+  {
+   "t": 23.28,
+   "processed": 3311.0,
+   "sent": 4000,
+   "committed_lag": 1300
+  },
+  {
+   "t": 24.29,
+   "processed": 3642.0,
+   "sent": 4500,
+   "committed_lag": 1800
+  },
+  {
+   "t": 25.3,
+   "processed": 3935.0,
+   "sent": 5000,
+   "committed_lag": 2300
+  },
+  {
+   "t": 26.3,
+   "processed": 4232.0,
+   "sent": 5500,
+   "committed_lag": 300
+  },
+  {
+   "t": 27.31,
+   "processed": 4513.0,
+   "sent": 6000,
+   "committed_lag": 800
+  },
+  {
+   "t": 28.32,
+   "processed": 4755.0,
+   "sent": 6500,
+   "committed_lag": 1300
+  },
+  {
+   "t": 29.32,
+   "processed": 4998.0,
+   "sent": 7000,
+   "committed_lag": 1800
+  },
+  {
+   "t": 30.34,
+   "processed": 5256.0,
+   "sent": 7500,
+   "committed_lag": 2300
+  },
+  {
+   "t": 31.36,
+   "processed": 5487.0,
+   "sent": 8000,
+   "committed_lag": 300
+  },
+  {
+   "t": 32.37,
+   "processed": 5719.0,
+   "sent": 8500,
+   "committed_lag": 800
+  },
+  {
+   "t": 33.38,
+   "processed": 5950.0,
+   "sent": 9000,
+   "committed_lag": 1300
+  },
+  {
+   "t": 34.39,
+   "processed": 6161.0,
+   "sent": 9500,
+   "committed_lag": 1800
+  },
+  {
+   "t": 35.4,
+   "processed": 6366.0,
+   "sent": 10000,
+   "committed_lag": 2300
+  },
+  {
+   "t": 36.41,
+   "processed": 6562.0,
+   "sent": 10500,
+   "committed_lag": 300
+  },
+  {
+   "t": 37.42,
+   "processed": 6756.0,
+   "sent": 11000,
+   "committed_lag": 800
+  },
+  {
+   "t": 38.43,
+   "processed": 6924.0,
+   "sent": 11500,
+   "committed_lag": 1300
+  },
+  {
+   "t": 39.45,
+   "processed": 7110.0,
+   "sent": 12000,
+   "committed_lag": 1800
+  },
+  {
+   "t": 40.46,
+   "processed": 7304.0,
+   "sent": 12100,
+   "committed_lag": 1900
+  },
+  {
+   "t": 41.47,
+   "processed": 7482.0,
+   "sent": 12200,
+   "committed_lag": -100
+  },
+  {
+   "t": 42.48,
+   "processed": 7686.0,
+   "sent": 12300,
+   "committed_lag": 0
+  },
+  {
+   "t": 43.49,
+   "processed": 7841.0,
+   "sent": 12400,
+   "committed_lag": 100
+  },
+  {
+   "t": 44.5,
+   "processed": 7985.0,
+   "sent": 12500,
+   "committed_lag": 200
+  },
+  {
+   "t": 45.51,
+   "processed": 8174.0,
+   "sent": 12600,
+   "committed_lag": 300
+  },
+  {
+   "t": 46.52,
+   "processed": 8319.0,
+   "sent": 12700,
+   "committed_lag": -100
+  },
+  {
+   "t": 47.53,
+   "processed": 8460.0,
+   "sent": 12800,
+   "committed_lag": 0
+  },
+  {
+   "t": 48.54,
+   "processed": 8611.0,
+   "sent": 12900,
+   "committed_lag": 100
+  },
+  {
+   "t": 49.55,
+   "processed": 8745.0,
+   "sent": 13000,
+   "committed_lag": 200
+  },
+  {
+   "t": 50.56,
+   "processed": 8906.0,
+   "sent": 13100,
+   "committed_lag": 300
+  },
+  {
+   "t": 51.58,
+   "processed": 9053.0,
+   "sent": 13200,
+   "committed_lag": -100
+  },
+  {
+   "t": 52.59,
+   "processed": 9214.0,
+   "sent": 13300,
+   "committed_lag": 0
+  },
+  {
+   "t": 53.61,
+   "processed": 9355.0,
+   "sent": 13400,
+   "committed_lag": 100
+  },
+  {
+   "t": 54.62,
+   "processed": 9486.0,
+   "sent": 13500,
+   "committed_lag": 200
+  },
+  {
+   "t": 55.64,
+   "processed": 9617.0,
+   "sent": 13600,
+   "committed_lag": 300
+  },
+  {
+   "t": 56.65,
+   "processed": 9751.0,
+   "sent": 13700,
+   "committed_lag": -100
+  },
+  {
+   "t": 57.66,
+   "processed": 9891.0,
+   "sent": 13800,
+   "committed_lag": 0
+  },
+  {
+   "t": 58.67,
+   "processed": 10007.0,
+   "sent": 13900,
+   "committed_lag": 100
+  },
+  {
+   "t": 59.69,
+   "processed": 10119.0,
+   "sent": 14000,
+   "committed_lag": 200
+  },
+  {
+   "t": 60.7,
+   "processed": 10245.0,
+   "sent": 14000,
+   "committed_lag": 200
+  },
+  {
+   "t": 61.71,
+   "processed": 10358.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 62.73,
+   "processed": 10479.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 63.74,
+   "processed": 10588.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 64.75,
+   "processed": 10696.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 65.76,
+   "processed": 10832.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 66.78,
+   "processed": 10937.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 67.79,
+   "processed": 11040.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 68.81,
+   "processed": 11155.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 69.83,
+   "processed": 11275.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 70.84,
+   "processed": 11387.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 71.85,
+   "processed": 11500.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 72.87,
+   "processed": 11614.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 73.89,
+   "processed": 11734.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 74.9,
+   "processed": 11865.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 75.92,
+   "processed": 11976.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 76.93,
+   "processed": 12094.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 77.94,
+   "processed": 12194.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 78.96,
+   "processed": 12304.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 79.97,
+   "processed": 12384.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 80.98,
+   "processed": 12490.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 82.0,
+   "processed": 12594.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 83.01,
+   "processed": 12686.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 84.02,
+   "processed": 12793.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 85.04,
+   "processed": 12892.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 86.05,
+   "processed": 12973.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 87.06,
+   "processed": 13066.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 88.08,
+   "processed": 13172.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 89.09,
+   "processed": 13260.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 90.1,
+   "processed": 13346.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 91.12,
+   "processed": 13445.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 92.14,
+   "processed": 13545.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 93.15,
+   "processed": 13644.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 94.16,
+   "processed": 13729.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 95.18,
+   "processed": 13816.0,
+   "sent": 14000,
+   "committed_lag": -200
+  },
+  {
+   "t": 96.19,
+   "processed": 13916.0,
+   "sent": 14000,
+   "committed_lag": -200
+  }
+ ]
+}

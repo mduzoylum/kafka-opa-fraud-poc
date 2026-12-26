@@ -1,0 +1,34 @@
+# Gerçek işlem verisi — kaynak kurumla yapılan izin kapsamında paylaşılamaz.
+# Bu dosyalar hiçbir aşamada bu depoya eklenmemelidir.
+real_transactions.json
+real_transactions.json.bak_with_ip
+*.bak_with_ip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

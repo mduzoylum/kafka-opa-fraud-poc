@@ -1,0 +1,116 @@
+{
+ "zaman": "2026-12-26T00:57:28+03:00",
+ "islemci": "Apple M2",
+ "cekirdek": 8,
+ "bellek_bayt": 17179869184,
+ "isletim_sistemi": "macOS 26.6.2 25G83",
+ "docker": {
+  "motor": "29.10.2",
+  "platform": "Docker Desktop 4.103.0 (249122)",
+  "cpu": 8,
+  "bellek_bayt": 8319705088
+ },
+ "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+ "pip_freeze": [
+  "certifi==2026.11.20",
+  "charset-normalizer==3.5.3",
+  "cloudpickle==3.1.3",
+  "idna==3.22",
+  "joblib==1.6.0",
+  "kafka-python==2.3.0",
+  "narwhals==2.31.0",
+  "numpy==2.5.5",
+  "pandas==3.1.2",
+  "prometheus_client==0.20.0",
+  "psutil==5.9.8",
+  "python-dateutil==4.0.0",
+  "requests==2.31.0",
+  "scikit-learn==1.10.0",
+  "scipy==1.18.1",
+  "threadpoolctl==3.8.0",
+  "tzdata==2026.6",
+  "urllib3==2.8.1"
+ ],
+ "opa_version": "Version: 1.23.3\nBuild Commit: 709b0ad609bf523d997db014361069a2e2ba56c2\nBuild Timestamp: 2026-12-16T18:44:38Z\nBuild Hostname: \nGo Version: go1.27.5\nPlatform: linux/arm64\nRego Version: v1\nWebAssembly: available",
+ "imajlar": {
+  "confluentinc/cp-kafka:7.4.0": {
+   "id": "sha256:187dac6627e7906c350f5f8c982f80ce735ff1a0e571a20de6000a309a12ce63",
+   "digest": [
+    "confluentinc/cp-kafka@sha256:187dac6627e7906c350f5f8c982f80ce735ff1a0e571a20de6000a309a12ce63"
+   ],
+   "mimari": "arm64"
+  },
+  "confluentinc/cp-zookeeper:7.4.0": {
+   "id": "sha256:90631f224b4397ecfb4e824e43d93e0e42656841c6d55ef635c49df3975260ae",
+   "digest": [
+    "confluentinc/cp-zookeeper@sha256:90631f224b4397ecfb4e824e43d93e0e42656841c6d55ef635c49df3975260ae"
+   ],
+   "mimari": "arm64"
+  },
+  "danielqsj/kafka-exporter:latest": {
+   "id": "sha256:e27e04ef607e3fdbe3ba29b9c7b490f56c6ec96573e92c8fd8ff4386533e5ccc",
+   "digest": [
+    "danielqsj/kafka-exporter@sha256:e27e04ef607e3fdbe3ba29b9c7b490f56c6ec96573e92c8fd8ff4386533e5ccc"
+   ],
+   "mimari": "arm64"
+  },
+  "gcr.io/cadvisor/cadvisor:v0.47.0": {
+   "id": "sha256:adc29827d88730174181e9fe221938323baa6ba8c5734c2ec52aa2e86a0c303e",
+   "digest": [
+    "gcr.io/cadvisor/cadvisor@sha256:adc29827d88730174181e9fe221938323baa6ba8c5734c2ec52aa2e86a0c303e"
+   ],
+   "mimari": "arm64"
+  },
+  "grafana/grafana:latest": {
+   "id": "sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7",
+   "digest": [
+    "grafana/grafana@sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7"
+   ],
+   "mimari": "arm64"
+  },
+  "obsidiandynamics/kafdrop": {
+   "id": "sha256:22f63776b5ccea972050ea73adf242b3f5a4403a2537b4413c4cc646d3c788d5",
+   "digest": [
+    "obsidiandynamics/kafdrop@sha256:22f63776b5ccea972050ea73adf242b3f5a4403a2537b4413c4cc646d3c788d5"
+   ],
+   "mimari": "arm64"
+  },
+  "openpolicyagent/opa:latest": {
+   "id": "sha256:012b67c82077e3cefb3e461a619d76f02edc1ecac8bb6c5eb1488946ecf92b74",
+   "digest": [
+    "openpolicyagent/opa@sha256:012b67c82077e3cefb3e461a619d76f02edc1ecac8bb6c5eb1488946ecf92b74"
+   ],
+   "mimari": "arm64"
+  },
+  "prom/node-exporter:latest": {
+   "id": "sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe",
+   "digest": [
+    "prom/node-exporter@sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe"
+   ],
+   "mimari": "arm64"
+  },
+  "prom/prometheus:latest": {
+   "id": "sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+   "digest": [
+    "prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c"
+   ],
+   "mimari": "arm64"
+  }
+ },
+ "konu": "Topic: payment-transactions\tTopicId: JQOTMfadRKmLkSTrMX-fRQ\tPartitionCount: 3\tReplicationFactor: 1\tConfigs: \n\tTopic: payment-transactions\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: payment-transactions\tPartition: 1\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: payment-transactions\tPartition: 2\tLeader: 1\tReplicas: 1\tIsr: 1",
+ "opa_politika_kural_sayisi": 20,
+ "git_commit": "795ea4a",
+ "kayit_sayisi": 10822,
+ "compose_farki": "container_name tezv5- oneki; Kafdrop dis portu 9001; bagli yapilandirma dosyalari ev dizinindeki kopyadan",
+ "containerlar": [
+  "tezv5-grafana Up About a minute",
+  "tezv5-prometheus Up About a minute",
+  "tezv5-opa Up About a minute",
+  "tezv5-cadvisor Up About a minute (healthy)",
+  "tezv5-node-exporter Up About a minute",
+  "tezv5-kafka-exporter Up About a minute",
+  "tezv5-kafdrop Up About a minute",
+  "tezv5-kafka Up About a minute (healthy)",
+  "tezv5-zookeeper Up About a minute"
+ ]
+}

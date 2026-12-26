@@ -1,0 +1,310 @@
+{
+ "on": {
+  "zaman": "2026-12-26T01:14:57+03:00",
+  "guc": "AC",
+  "islenen_sayaci": 0.0,
+  "birikim": 0,
+  "blocked_users_ilk_okuma": 0,
+  "blocked_users": 0,
+  "sonra": {
+   "zaman": "2026-12-26T01:15:08+03:00",
+   "guc": "AC",
+   "islenen_sayaci": 30.0,
+   "birikim": 0,
+   "engelli_kullanicilar": [
+    "999"
+   ],
+   "donus_kodu": 0,
+   "kapanis": [
+    "SIGINT",
+    0
+   ]
+  }
+ },
+ "gonderilen": 30,
+ "izin": 5,
+ "ret": 25,
+ "hatalar": {
+  "OPA HTTP Hatası": 0,
+  "OPA Bağlantı Hatası": 0,
+  "OPA Güncelleme Hatası": 0,
+  "İşlem hatası": 0
+ },
+ "isleme_sirasi": [
+  {
+   "i": 0,
+   "karar": "izin",
+   "risk": 0
+  },
+  {
+   "i": 1,
+   "karar": "izin",
+   "risk": 30
+  },
+  {
+   "i": 2,
+   "karar": "izin",
+   "risk": 30
+  },
+  {
+   "i": 3,
+   "karar": "izin",
+   "risk": 30
+  },
+  {
+   "i": 4,
+   "karar": "izin",
+   "risk": 30
+  },
+  {
+   "i": 5,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Risk Skoru Eşik Değeri Aşıldı (Risk: 100 >= 70)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 6,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 7,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 8,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 9,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 10,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 11,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 12,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 13,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 14,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 15,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 16,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 17,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 18,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 19,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 20,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 21,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 22,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 23,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 24,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 25,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 26,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 27,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 28,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  },
+  {
+   "i": 29,
+   "karar": "ret",
+   "risk": 100,
+   "gerekce": "Kullanıcı OPA Kara Listesinde (MASAK Uyum Blokajı)",
+   "kurallar": [
+    "K5: Kart Deneme Hız Anomalisi (+70)",
+    "K16: Küsurat Anomalisi (+30)"
+   ]
+  }
+ ]
+}

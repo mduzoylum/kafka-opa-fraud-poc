@@ -1,0 +1,60 @@
+global:
+  scrape_interval: 5s      # Her 5 saniyede metrik topla (bildiri için yüksek çözünürlük)
+  evaluation_interval: 5s
+  scrape_timeout: 5s
+  external_labels:
+    monitor: 'fintech-poc'
+    environment: 'thesis-demo'
+
+# Alert kuralları (opsiyonel)
+rule_files:
+  # - "alert_rules.yml"
+
+scrape_configs:
+  # Prometheus'un kendi metrikleri
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Sistem metrikleri (CPU, RAM, Disk)
+  - job_name: 'node-exporter'
+    static_configs:
+      - targets: ['node-exporter:9100']
+        labels:
+          service: 'system'
+
+  # Kafka metrikleri (Consumer Lag, Throughput)
+  - job_name: 'kafka'
+    static_configs:
+      - targets: ['kafka-exporter:9308']
+        labels:
+          service: 'kafka'
+
+  # Container metrikleri (Her servisin CPU/RAM kullanımı)
+  - job_name: 'cadvisor'
+    static_configs:
+      - targets: ['cadvisor:8080']
+        labels:
+          service: 'containers'
+
+  # OPA metrikleri
+  - job_name: 'opa'
+    static_configs:
+      - targets: ['opa:8181']
+    metrics_path: '/metrics'
+    scrape_interval: 10s
+
+  # Fraud Service (Python Prometheus Client)
+  - job_name: 'fraud-service'
+    static_configs:
+      - targets: ['host.docker.internal:8003']  # Mac/Windows için
+        # Linux için: ['172.17.0.1:8001']
+        labels:
+          service: 'fraud-detection'
+
+  # Payment Service (Python Prometheus Client)
+  - job_name: 'payment-service'
+    static_configs:
+      - targets: ['host.docker.internal:8002']
+        labels:
+          service: 'payment-replay'
